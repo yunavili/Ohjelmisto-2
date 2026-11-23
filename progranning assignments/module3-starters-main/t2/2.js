@@ -1,3 +1,5 @@
+'use strict';
+
 const target = document.getElementById('target');
 const items = ['First item', 'Second item', 'Third item'];
 
@@ -8,6 +10,6 @@ for (let i = 0; i < items.length; i++) {
     if (i == 1) {
         li.classList.add('my-item');
     }
-    
+
     target.appendChild(li);
 }

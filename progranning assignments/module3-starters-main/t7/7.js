@@ -1,3 +1,5 @@
+"use strict";
+
 const trigger = document.getElementById('trigger');
 const target = document.getElementById('target');
 

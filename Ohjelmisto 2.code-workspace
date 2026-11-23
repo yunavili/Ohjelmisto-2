@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "SSH FS - shell.metropolia.fi",
+			"uri": "ssh://shell.metropolia.fi/"
+		}
+	],
+	"settings": {}
+}
