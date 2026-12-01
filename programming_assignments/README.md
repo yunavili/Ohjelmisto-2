@@ -43,3 +43,11 @@ Completed assignments:
 - Task 8: 4 p
 
 **Total 20p**
+
+### Flask Server
+Completed assignments:
+- Task 1: 4 p
+- Task 2: 10 p
+- Task 3: 6 p
+
+**Total 20p**
