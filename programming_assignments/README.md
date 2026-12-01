@@ -4,7 +4,7 @@
 
 [My link to js modules folder at users.metropolia.fi](https://users.metropolia.fi/~yuliiai/js1-folder/)
 
-Completed assignments:
+Completed assignments module 1-2:
 - Task 1: 1 p
 - Task 2: 2 p
 - Task 3: 3 p
@@ -49,5 +49,16 @@ Completed assignments:
 - Task 1: 4 p
 - Task 2: 10 p
 - Task 3: 6 p
+
+**Total 20p**
+
+### JS module 5
+Completed assignments:
+- Task 1: 2 p
+- Task 2: 3 p
+- Task 3: 7 p
+- Task 4: 2 p
+- Task 5: 2 p
+- Task 6: 4 p
 
 **Total 20p**
